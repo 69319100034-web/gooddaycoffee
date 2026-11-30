@@ -1,26 +1,23 @@
-/* =========================================
-   1. Variables & Reset (คุมโทนสีตามที่กำหนด)
-   ========================================= */
+/* กำหนดตัวแปรชุดสีตามแบรนด์ Good Day Coffee */
 :root {
-    --bg-primary: #F9F4EE;       /* ครีมอ่อน / ลาเต้จาง (Soft Cream) */
-    --bg-primary-alt: #F5EFE6;   /* ครีมอ่อนโทนรอง */
-    --bg-secondary: #E6DCD0;     /* น้ำตาลนม / คาปูชิโน่ (Warm Taupe) */
-    --bg-dark-taupe: #8E7361;    /* น้ำตาลคาปูชิโน่เข้ม */
-    --text-primary: #4A2C18;     /* น้ำตาลเข้มเมล็ดกาแฟ (Dark Roast) */
-    --text-secondary: #6E5D53;   /* น้ำตาลเทา (Muted Brown) */
-    --btn-primary: #5D7B2A;      /* เขียวมัทฉะ (Matcha Green) */
-    --btn-primary-hover: #496220;
-    --accent-yellow: #F4A938;    /* เหลืองคาราเมล */
-    --accent-yellow-hover: #df9424;
-    --accent-red: #C81E1E;       /* แดงโปรโมชั่น */
-    --white: #FFFFFF;
-    --shadow-sm: 0 4px 12px rgba(74, 44, 24, 0.08);
-    --shadow-md: 0 10px 25px rgba(74, 44, 24, 0.12);
-    --radius-md: 12px;
-    --radius-lg: 20px;
+    --bg-primary: #FAF3EA;      /* Warm Cream - พื้นหลังหลัก */
+    --bg-secondary: #EFE5D8;    /* Soft Latte - พื้นหลังรอง */
+    --bg-white: #FFFFFF;
+    --text-primary: #4E2A14;    /* Dark Roast - ข้อความหลัก */
+    --text-secondary: #7A5C48;  /* Mocha Brown - ข้อความรอง */
+    --accent-brown: #6F3A18;    /* Espresso Accent - ปุ่มกดหลัก */
+    --accent-brown-hover: #52290F;
+    --accent-green: #668033;    /* Matcha Green - สีเน้นจุดเด่น */
+    --accent-amber: #F5B041;    /* Warm Amber - สีเน้นโปรโมชั่น */
+    --accent-amber-hover: #E09B2D;
+    --shadow-sm: 0 4px 12px rgba(78, 42, 20, 0.06);
+    --shadow-md: 0 10px 25px rgba(78, 42, 20, 0.12);
+    --radius-md: 16px;
+    --radius-lg: 24px;
     --transition: all 0.3s ease;
 }
 
+/* Reset & Base Styles */
 * {
     margin: 0;
     padding: 0;
@@ -53,65 +50,24 @@ a {
     color: inherit;
 }
 
-ul {
-    list-style: none;
-}
-
 .container {
-    width: 90%;
+    width: 100%;
     max-width: 1140px;
     margin: 0 auto;
+    padding: 0 20px;
 }
 
-/* =========================================
-   2. Buttons & Hover Effects
-   ========================================= */
+/* Buttons & Hover Effects */
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 12px 24px;
+    display: inline-block;
+    padding: 10px 24px;
     border-radius: 50px;
     font-weight: 500;
     font-size: 1rem;
-    border: none;
     cursor: pointer;
+    border: 2px solid transparent;
     transition: var(--transition);
-}
-
-.btn-primary {
-    background-color: var(--btn-primary);
-    color: var(--white);
-    box-shadow: 0 4px 14px rgba(93, 123, 42, 0.3);
-}
-
-.btn-primary:hover {
-    background-color: var(--btn-primary-hover);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(93, 123, 42, 0.4);
-}
-
-.btn-accent {
-    background-color: var(--accent-yellow);
-    color: var(--text-primary);
-    font-weight: 600;
-    box-shadow: 0 4px 14px rgba(244, 169, 56, 0.35);
-}
-
-.btn-accent:hover {
-    background-color: var(--accent-yellow-hover);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(244, 169, 56, 0.45);
-}
-
-.btn-secondary {
-    background-color: var(--bg-secondary);
-    color: var(--text-primary);
-}
-
-.btn-secondary:hover {
-    background-color: #d6c8b8;
+    text-align: center;
 }
 
 .btn-lg {
@@ -119,21 +75,85 @@ ul {
     font-size: 1.05rem;
 }
 
-.btn-sm {
-    padding: 8px 16px;
-    font-size: 0.9rem;
+.btn-primary {
+    background-color: var(--accent-brown);
+    color: var(--bg-white);
 }
 
-/* =========================================
-   3. Sticky Navbar
-   ========================================= */
+.btn-primary:hover {
+    background-color: var(--accent-brown-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(111, 58, 24, 0.3);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: var(--accent-brown);
+    color: var(--accent-brown);
+}
+
+.btn-outline:hover {
+    background-color: var(--accent-brown);
+    color: var(--bg-white);
+    transform: translateY(-3px);
+}
+
+.btn-amber {
+    background-color: var(--accent-amber);
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.btn-amber:hover {
+    background-color: var(--accent-amber-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(245, 176, 65, 0.4);
+}
+
+.btn-green {
+    background-color: var(--accent-green);
+    color: var(--bg-white);
+}
+
+.btn-green:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-family: 'Prompt', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.badge-green {
+    background-color: rgba(102, 128, 51, 0.15);
+    color: var(--accent-green);
+}
+
+.badge-brown {
+    background-color: rgba(111, 58, 24, 0.12);
+    color: var(--accent-brown);
+}
+
+.badge-amber {
+    background-color: rgba(245, 176, 65, 0.25);
+    color: var(--text-primary);
+}
+
+/* 1. Sticky Navbar */
 .navbar {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: rgba(249, 244, 238, 0.96);
+    background-color: rgba(250, 243, 234, 0.95);
     backdrop-filter: blur(8px);
-    border-bottom: 1px solid rgba(74, 44, 24, 0.1);
+    border-bottom: 1px solid rgba(78, 42, 20, 0.08);
     transition: var(--transition);
 }
 
@@ -143,8 +163,8 @@ ul {
 
 .nav-container {
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
     height: 76px;
 }
 
@@ -157,256 +177,188 @@ ul {
 .nav-logo {
     height: 52px;
     width: auto;
-    object-fit: contain;
+    border-radius: 50%;
     transition: var(--transition);
 }
 
 .logo-link:hover .nav-logo {
-    transform: scale(1.05);
+    transform: rotate(-5deg) scale(1.05);
 }
 
 .brand-name {
-    font-size: 1.25rem;
+    font-size: 1.35rem;
     font-weight: 700;
     color: var(--text-primary);
 }
 
-.nav-list {
+.nav-links {
     display: flex;
     align-items: center;
     gap: 28px;
 }
 
-.nav-link {
+.nav-item {
     font-family: 'Prompt', sans-serif;
-    font-size: 0.98rem;
     font-weight: 500;
     color: var(--text-primary);
     position: relative;
-    padding: 4px 0;
     transition: var(--transition);
 }
 
-.nav-link::after {
+.nav-item::after {
     content: '';
     position: absolute;
-    bottom: 0;
+    bottom: -4px;
     left: 0;
     width: 0;
     height: 2px;
-    background-color: var(--btn-primary);
+    background-color: var(--accent-brown);
     transition: var(--transition);
 }
 
-.nav-link:hover {
-    color: var(--btn-primary);
+.nav-item:hover {
+    color: var(--accent-brown);
 }
 
-.nav-link:hover::after {
+.nav-item:hover::after {
     width: 100%;
 }
 
-.nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.cart-btn {
-    background-color: var(--text-primary);
-    color: var(--bg-primary);
-    border: none;
-    padding: 8px 16px;
-    border-radius: 50px;
-    font-family: 'Prompt', sans-serif;
-    font-size: 0.9rem;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    transition: var(--transition);
-}
-
-.cart-btn:hover {
-    background-color: var(--btn-primary);
-    transform: translateY(-1px);
-}
-
-.cart-badge {
-    background-color: var(--accent-yellow);
-    color: var(--text-primary);
-    font-weight: 700;
-    padding: 1px 7px;
-    border-radius: 50px;
-    font-size: 0.8rem;
-}
-
-/* Hamburger Menu (Mobile) */
-.hamburger {
+.mobile-menu-btn {
     display: none;
     flex-direction: column;
     gap: 5px;
     background: none;
     border: none;
     cursor: pointer;
-    padding: 4px;
+    padding: 5px;
 }
 
-.hamburger span {
-    width: 25px;
+.mobile-menu-btn span {
+    width: 26px;
     height: 3px;
     background-color: var(--text-primary);
     border-radius: 3px;
     transition: var(--transition);
 }
 
-/* =========================================
-   4. Hero Section (Banner)
-   ========================================= */
+/* 2. Hero Section */
 .hero-section {
-    background-color: var(--bg-primary-alt);
+    padding: 32px 0 60px;
 }
 
-.hero-wrapper {
-    position: relative;
-    width: 100%;
-    max-width: 1440px;
-    margin: 0 auto;
+.hero-banner-wrapper {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
 }
 
-.hero-banner-img {
+.hero-banner {
     width: 100%;
     height: auto;
     object-fit: cover;
+    transition: transform 0.6s ease;
 }
 
-.hero-cta-overlay {
+.hero-banner-wrapper:hover .hero-banner {
+    transform: scale(1.015);
+}
+
+.hero-actions {
     display: flex;
     justify-content: center;
     gap: 16px;
-    padding: 20px 16px;
-    background-color: var(--bg-secondary);
+    margin-top: 28px;
+    flex-wrap: wrap;
 }
 
-/* =========================================
-   5. Sections General
-   ========================================= */
-.section {
-    padding: 72px 0;
-}
-
+/* Section Header Shared */
 .section-header {
     text-align: center;
     max-width: 640px;
     margin: 0 auto 48px;
 }
 
-.section-subtitle {
-    display: inline-block;
-    font-family: 'Prompt', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--btn-primary);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 6px;
-}
-
-.section-title {
+.section-header h2 {
     font-size: 2.1rem;
-    font-weight: 700;
     color: var(--text-primary);
     margin-bottom: 12px;
 }
 
-.section-desc {
+.section-header p {
     color: var(--text-secondary);
     font-size: 1.05rem;
 }
 
-/* =========================================
-   6. Features Section (จุดเด่น 3 ไอคอน)
-   ========================================= */
-.features-section {
-    background-color: var(--bg-primary);
+/* 3. Brand Highlights */
+.highlights-section {
+    padding: 72px 0;
+    background-color: var(--bg-secondary);
 }
 
-.features-grid {
+.highlights-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 28px;
 }
 
-.feature-card {
-    background-color: var(--white);
-    padding: 36px 24px;
-    border-radius: var(--radius-lg);
+.highlight-card {
+    background-color: var(--bg-primary);
+    padding: 36px 28px;
+    border-radius: var(--radius-md);
     text-align: center;
     box-shadow: var(--shadow-sm);
-    border: 1px solid rgba(74, 44, 24, 0.06);
     transition: var(--transition);
 }
 
-.feature-card:hover {
-    transform: translateY(-6px);
+.highlight-card:hover {
+    transform: translateY(-8px);
     box-shadow: var(--shadow-md);
 }
 
-.feature-icon-box {
-    width: 100px;
-    height: 100px;
+.icon-box {
+    width: 96px;
+    height: 96px;
     margin: 0 auto 20px;
-    background-color: var(--bg-primary-alt);
+    background-color: var(--bg-white);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 14px;
-    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
 }
 
-.feature-card:hover .feature-icon-box {
-    transform: scale(1.08);
-    background-color: var(--bg-secondary);
-}
-
-.feature-icon {
-    width: 100%;
-    height: 100%;
+.icon-box img {
+    max-height: 100%;
     object-fit: contain;
 }
 
-.feature-title {
-    font-size: 1.25rem;
-    font-weight: 600;
-    color: var(--text-primary);
+.highlight-card h3 {
+    font-size: 1.3rem;
     margin-bottom: 10px;
+    color: var(--text-primary);
 }
 
-.feature-text {
+.highlight-card p {
     color: var(--text-secondary);
     font-size: 0.98rem;
 }
 
-/* =========================================
-   7. Product Grid Section (เมนูแนะนำ)
-   ========================================= */
+/* 4. Menu Showcase (Product Grid) */
 .menu-section {
-    background-color: var(--bg-primary-alt);
+    padding: 80px 0;
 }
 
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 32px;
-    max-width: 900px;
-    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
 }
 
 .product-card {
-    position: relative;
-    background-color: var(--white);
-    border-radius: var(--radius-lg);
+    background-color: var(--bg-white);
+    border-radius: var(--radius-md);
     overflow: hidden;
     box-shadow: var(--shadow-sm);
     transition: var(--transition);
@@ -415,63 +367,57 @@ ul {
 }
 
 .product-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-8px);
     box-shadow: var(--shadow-md);
 }
 
-.product-badge {
-    position: absolute;
-    top: 16px;
-    left: 16px;
-    z-index: 2;
-    padding: 5px 14px;
-    border-radius: 50px;
-    font-family: 'Prompt', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 600;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-}
-
-.badge-bestseller {
-    background-color: var(--accent-red);
-    color: var(--white);
-}
-
-.badge-recommend {
-    background-color: var(--accent-yellow);
-    color: var(--text-primary);
-}
-
-.product-img-wrapper {
-    width: 100%;
+.product-img-wrap {
+    position: relative;
     aspect-ratio: 1 / 1;
     overflow: hidden;
-    background-color: var(--bg-primary);
+    background-color: var(--bg-secondary);
 }
 
-.product-img {
+.product-img-wrap img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s ease;
 }
 
-.product-card:hover .product-img {
-    transform: scale(1.04);
+.product-card:hover .product-img-wrap img {
+    transform: scale(1.06);
 }
 
-.product-body {
+.product-tag {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-family: 'Prompt', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--bg-white);
+}
+
+.tag-matcha {
+    background-color: var(--accent-green);
+}
+
+.tag-organic {
+    background-color: var(--accent-brown);
+}
+
+.product-info {
     padding: 24px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     flex-grow: 1;
 }
 
-.product-name {
-    font-size: 1.3rem;
-    font-weight: 600;
-    color: var(--text-primary);
+.product-info h3 {
+    font-size: 1.35rem;
     margin-bottom: 8px;
 }
 
@@ -479,205 +425,170 @@ ul {
     color: var(--text-secondary);
     font-size: 0.95rem;
     margin-bottom: 20px;
+    flex-grow: 1;
 }
 
 .product-footer {
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
     padding-top: 16px;
-    border-top: 1px solid rgba(74, 44, 24, 0.08);
+    border-top: 1px solid var(--bg-secondary);
 }
 
-.product-price {
+.price {
     font-family: 'Prompt', sans-serif;
-    font-size: 1.5rem;
+    font-size: 1.4rem;
     font-weight: 700;
-    color: var(--text-primary);
+    color: var(--accent-brown);
 }
 
-/* =========================================
-   8. Promotion Section (Secondary Background)
-   ========================================= */
-.promo-section {
+/* 5. Promotion Section */
+.promotion-section {
+    padding: 60px 0 80px;
     background-color: var(--bg-secondary);
 }
 
-.promo-container {
+.promo-box {
     display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    gap: 44px;
-    align-items: center;
-    background-color: var(--bg-primary);
-    padding: 36px;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--bg-white);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
-}
-
-.promo-image-col {
-    border-radius: var(--radius-md);
     overflow: hidden;
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-md);
+    align-items: center;
 }
 
-.promo-img {
+.promo-image img {
     width: 100%;
-    height: auto;
-    transition: transform 0.4s ease;
+    height: 100%;
+    object-fit: cover;
 }
 
-.promo-image-col:hover .promo-img {
-    transform: scale(1.03);
+.promo-content {
+    padding: 48px;
 }
 
-.promo-tag {
-    display: inline-block;
-    background-color: var(--accent-red);
-    color: var(--white);
-    font-family: 'Prompt', sans-serif;
-    font-size: 0.85rem;
-    font-weight: 600;
-    padding: 5px 14px;
-    border-radius: 50px;
-    margin-bottom: 14px;
-}
-
-.promo-title {
-    font-size: 1.9rem;
-    font-weight: 700;
-    color: var(--text-primary);
+.promo-content h2 {
+    font-size: 2rem;
     line-height: 1.3;
     margin-bottom: 16px;
-}
-
-.highlight-text {
-    color: var(--accent-red);
-}
-
-.promo-desc {
-    color: var(--text-secondary);
-    font-size: 1.02rem;
-    margin-bottom: 18px;
-}
-
-.promo-list {
-    margin-bottom: 26px;
-}
-
-.promo-list li {
     color: var(--text-primary);
-    font-weight: 500;
-    margin-bottom: 6px;
 }
 
-/* =========================================
-   9. Footer
-   ========================================= */
+.promo-detail {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+
+.promo-period {
+    background-color: var(--bg-primary);
+    padding: 12px 18px;
+    border-radius: 12px;
+    border-left: 4px solid var(--accent-amber);
+    margin-bottom: 28px;
+    font-size: 0.95rem;
+}
+
+/* 6. Footer */
 .footer {
     background-color: var(--text-primary);
     color: var(--bg-primary);
-    padding-top: 56px;
+    padding-top: 60px;
 }
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1.2fr;
-    gap: 36px;
+    grid-template-columns: 2fr 1fr 1.2fr;
+    gap: 40px;
     padding-bottom: 40px;
-    border-bottom: 1px solid rgba(249, 244, 238, 0.15);
 }
 
 .footer-logo-wrap {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
 }
 
 .footer-logo {
+    width: 48px;
     height: 48px;
-    width: auto;
-    background-color: var(--white);
-    padding: 4px;
     border-radius: 50%;
+    background-color: var(--bg-white);
+    padding: 2px;
 }
 
-.footer-brand h3 {
-    font-size: 1.3rem;
-    color: var(--white);
-}
-
-.footer-brand p {
-    color: var(--bg-secondary);
-    font-size: 0.95rem;
-}
-
-.footer h4 {
-    font-size: 1.1rem;
-    color: var(--accent-yellow);
+.footer h3, .footer h4 {
+    color: var(--bg-white);
     margin-bottom: 14px;
 }
 
-.footer-links ul li {
+.footer-logo-wrap h3 {
+    margin-bottom: 0;
+}
+
+.footer p, .footer li {
+    color: rgba(250, 243, 234, 0.8);
+    font-size: 0.95rem;
     margin-bottom: 8px;
 }
 
-.footer-links a {
-    color: var(--bg-secondary);
+.footer ul {
+    list-style: none;
+}
+
+.footer a {
     transition: var(--transition);
 }
 
-.footer-links a:hover {
-    color: var(--accent-yellow);
+.footer a:hover {
+    color: var(--accent-amber);
     padding-left: 4px;
-}
-
-.footer-contact p {
-    color: var(--bg-secondary);
-    margin-bottom: 8px;
-    font-size: 0.95rem;
 }
 
 .footer-bottom {
     text-align: center;
-    padding: 18px 0;
+    padding: 20px;
+    border-top: 1px solid rgba(250, 243, 234, 0.12);
     font-size: 0.9rem;
-    color: var(--bg-secondary);
 }
 
-/* =========================================
-   10. Modals (Promo & Cart)
-   ========================================= */
-.modal-backdrop {
+/* Modal */
+.modal-overlay {
     position: fixed;
     inset: 0;
-    background-color: rgba(74, 44, 24, 0.65);
-    display: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
     align-items: center;
     justify-content: center;
     z-index: 2000;
-    padding: 16px;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+    padding: 20px;
 }
 
-.modal-backdrop.active {
-    display: flex;
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
 }
 
-.modal-box {
-    position: relative;
+.modal-content {
     background-color: var(--bg-primary);
+    padding: 36px 28px;
+    border-radius: var(--radius-md);
+    max-width: 420px;
     width: 100%;
-    max-width: 440px;
-    padding: 32px 24px;
-    border-radius: var(--radius-lg);
     text-align: center;
-    box-shadow: var(--shadow-md);
-    animation: popIn 0.25s ease;
+    position: relative;
+    transform: translateY(20px);
+    transition: var(--transition);
 }
 
-@keyframes popIn {
-    from { transform: scale(0.92); opacity: 0; }
-    to { transform: scale(1); opacity: 1; }
+.modal-overlay.active .modal-content {
+    transform: translateY(0);
 }
 
 .modal-close {
@@ -689,106 +600,44 @@ ul {
     font-size: 1.8rem;
     color: var(--text-secondary);
     cursor: pointer;
-    transition: var(--transition);
 }
 
-.modal-close:hover {
-    color: var(--accent-red);
+.modal-content h3 {
+    margin-bottom: 12px;
+    font-size: 1.4rem;
 }
 
-.modal-title {
-    font-size: 1.45rem;
-    color: var(--text-primary);
-    margin-bottom: 10px;
-}
-
-.modal-desc {
-    color: var(--text-secondary);
-    font-size: 0.95rem;
-    margin-bottom: 18px;
-}
-
-.coupon-box {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: var(--white);
-    border: 2px dashed var(--btn-primary);
-    padding: 10px 14px;
-    border-radius: var(--radius-md);
-    margin-bottom: 10px;
-}
-
-#promo-code-text {
-    font-family: 'Prompt', sans-serif;
-    font-weight: 700;
-    font-size: 1.15rem;
-    color: var(--text-primary);
-    letter-spacing: 1px;
-}
-
-.copy-feedback {
-    font-size: 0.88rem;
-    color: var(--btn-primary);
+#selectedMenuText {
     font-weight: 600;
-    min-height: 20px;
+    color: var(--accent-brown);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
 }
 
-/* Cart Items */
-.cart-items-list {
-    max-height: 240px;
-    overflow-y: auto;
-    margin: 16px 0;
-    text-align: left;
-    border-top: 1px solid rgba(74, 44, 24, 0.1);
-    border-bottom: 1px solid rgba(74, 44, 24, 0.1);
-    padding: 12px 0;
-}
-
-.cart-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 0;
-}
-
-.cart-item-title {
-    font-weight: 600;
-    color: var(--text-primary);
-}
-
-.cart-item-sub {
-    font-size: 0.88rem;
+.modal-subtext {
     color: var(--text-secondary);
+    margin-bottom: 24px;
 }
 
-.cart-total-row {
+.modal-buttons {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 1.15rem;
-    margin-bottom: 20px;
-}
-
-.cart-modal-actions {
-    display: flex;
+    flex-direction: column;
     gap: 12px;
-    justify-content: center;
 }
 
-/* =========================================
-   11. Responsive Design (Tablet & Mobile)
-   ========================================= */
+/* Responsive Design (Tablet & Mobile) */
 @media (max-width: 992px) {
-    .features-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
+    .highlights-grid,
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .promo-container {
+    .promo-box {
         grid-template-columns: 1fr;
-        gap: 28px;
-        padding: 24px;
+    }
+
+    .promo-content {
+        padding: 36px 28px;
     }
 
     .footer-grid {
@@ -797,70 +646,35 @@ ul {
 }
 
 @media (max-width: 768px) {
-    .hamburger {
+    .mobile-menu-btn {
         display: flex;
     }
 
-    .nav-menu {
+    .nav-links {
         position: absolute;
         top: 76px;
         left: 0;
         width: 100%;
         background-color: var(--bg-primary);
-        border-bottom: 1px solid rgba(74, 44, 24, 0.12);
+        flex-direction: column;
+        padding: 24px 20px;
+        gap: 18px;
+        border-bottom: 1px solid rgba(78, 42, 20, 0.1);
         box-shadow: var(--shadow-md);
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.35s ease;
+        display: none;
     }
 
-    .nav-menu.open {
-        max-height: 320px;
+    .nav-links.active {
+        display: flex;
     }
 
-    .nav-list {
-        flex-direction: column;
-        padding: 20px 0;
-        gap: 16px;
-    }
-
-    .brand-name {
-        font-size: 1.05rem;
-    }
-
-    .hero-cta-overlay {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .hero-btn {
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .section {
-        padding: 52px 0;
-    }
-
-    .section-title {
+    .section-header h2 {
         font-size: 1.75rem;
     }
 
-    .features-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .product-grid {
-        grid-template-columns: 1fr;
-        max-width: 420px;
-    }
-
-    .promo-title {
-        font-size: 1.55rem;
-    }
-
+    .highlights-grid,
+    .product-grid,
     .footer-grid {
         grid-template-columns: 1fr;
-        gap: 28px;
     }
 }
