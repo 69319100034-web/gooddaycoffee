@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Day Coffee - เติมความสุขในทุกแก้ว</title>
+    <!-- Google Fonts ภาษาไทย -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- เชื่อมต่อไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.png" alt="Good Day Coffee Logo" class="nav-logo">
+                <span class="brand-name">Good Day Coffee</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">หน้าแรก</a></li>
+                    <li><a href="#features" class="nav-link">จุดเด่นของเรา</a></li>
+                    <li><a href="#menu" class="nav-link">เมนูแนะนำ</a></li>
+                    <li><a href="#promotion" class="nav-link">โปรโมชั่น</a></li>
+                    <li><a href="#contact" class="nav-link">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="ตะกร้าสินค้า">
+                    🛒 ตะกร้า <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="hamburger" id="hamburger-btn" aria-label="เปิดเมนู">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Banner) -->
+    <section id="home" class="hero-section">
+        <div class="hero-wrapper">
+            <img src="images/banner.jpg" alt="Good Day Coffee Banner" class="hero-banner-img">
+            <div class="hero-cta-overlay">
+                <a href="#menu" class="btn btn-primary hero-btn">ดูเมนูเครื่องดื่ม</a>
+                <a href="#promotion" class="btn btn-accent hero-btn">รับโปรโมชั่นพิเศษ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (จุดเด่น 3 รายการ) -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">ทำไมต้องเลือกเรา</span>
+                <h2 class="section-title">ความพิถีพิถันในทุกแก้ว</h2>
+                <p class="section-desc">เติมความสุขในทุกแก้ว สดชื่นทุกวัน กับเครื่องดื่มหลากหลายเมนูในราคาที่คุ้มค่า</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-01.png" alt="พร้อมเสิร์ฟความสดชื่น" class="feature-icon">
+                    </div>
+                    <h3 class="feature-title">พร้อมเสิร์ฟความสดชื่น</h3>
+                    <p class="feature-text">บรรจุภัณฑ์สะดวกพกพา เก็บความหอมและความเย็นได้ยาวนาน พร้อมลุยทุกกิจกรรม</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-02.png" alt="กาแฟแท้หอมละมุน" class="feature-icon">
+                    </div>
+                    <h3 class="feature-title">กาแฟแท้ หอมละมุน</h3>
+                    <p class="feature-text">คัดสรรเมล็ดกาแฟคุณภาพ ชงสดใหม่แก้วต่อแก้ว ให้รสชาติเข้มข้นกลมกล่อมลงตัว</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-03.png" alt="มัทฉะพรีเมียม" class="feature-icon">
+                    </div>
+                    <h3 class="feature-title">มัทฉะแท้พรีเมียม</h3>
+                    <p class="feature-text">ผงมัทฉะเกรดคุณภาพ ตีสดใหม่ หอมกลิ่นชาเขียวแท้ ผสานความนุ่มละมุนของนมสด</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid Section (เมนูแนะนำ) -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Signature Menu</span>
+                <h2 class="section-title">เมนูเครื่องดื่มแนะนำ</h2>
+                <p class="section-desc">หลากหลายเมนูรสชาติหอมอร่อย ที่ลูกค้าติดใจมากที่สุด</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 01 -->
+                <article class="product-card">
+                    <div class="product-badge badge-bestseller">ขายดีอันดับ 1</div>
+                    <div class="product-img-wrapper">
+                        <img src="images/product-01.jpg" alt="Matcha Latte มัทฉะลาเต้" class="product-img">
+                    </div>
+                    <div class="product-body">
+                        <div class="product-info">
+                            <h3 class="product-name">Matcha Latte (มัทฉะลาเต้)</h3>
+                            <p class="product-desc">มัทฉะแท้เข้มข้น ผสานนมสดหอมมัน หวานกำลังดี สดชื่นทุกคำ</p>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">120.-</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-name="Matcha Latte (มัทฉะลาเต้)" data-price="120">
+                                + สั่งซื้อเลย
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 02 -->
+                <article class="product-card">
+                    <div class="product-badge badge-recommend">แนะนำ</div>
+                    <div class="product-img-wrapper">
+                        <img src="images/product-02.jpg" alt="Iced Americano อเมริกาโน่เย็น" class="product-img">
+                    </div>
+                    <div class="product-body">
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Americano (อเมริกาโน่เย็น)</h3>
+                            <p class="product-desc">ช็อตเอสเพรสโซ่เข้มข้น หอมกลิ่นคั่วกาแฟแท้ สดชื่นตื่นเต็มตา</p>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">85.-</span>
+                            <button class="btn btn-primary add-to-cart-btn" data-name="Iced Americano (อเมริกาโน่เย็น)" data-price="85">
+                                + สั่งซื้อเลย
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section id="promotion" class="section promo-section">
+        <div class="container">
+            <div class="promo-container">
+                <div class="promo-image-col">
+                    <img src="images/promotion.jpg" alt="โปรโมชั่น Good Day Coffee ซื้อ 1 แถม 1" class="promo-img">
+                </div>
+                <div class="promo-content-col">
+                    <span class="promo-tag">SPECIAL PROMOTION</span>
+                    <h2 class="promo-title">กาแฟสด หอมอร่อย เข้มข้น<br><span class="highlight-text">ซื้อ 1 แถม 1 เครื่องดื่มทุกเมนู!</span></h2>
+                    <p class="promo-desc">
+                        ชวนเพื่อนหรือคนรู้ใจมาเติมความสดชื่นด้วยกันกับโปรโมชั่นสุดคุ้ม กดรับโค้ดส่วนลดเพื่อใช้สิทธิ์ที่หน้าร้านหรือสั่งซื้อผ่านหน้าเว็บไซต์ได้ทันที
+                    </p>
+                    <ul class="promo-list">
+                        <li>✔ ใช้ได้กับเมนูเครื่องดื่มทุกรายการ</li>
+                        <li>✔ ระยะเวลาโปรโมชั่น: วันนี้ - 30 พฤศจิกายนนี้</li>
+                    </ul>
+                    <div class="promo-actions">
+                        <button class="btn btn-accent btn-lg" id="claim-promo-btn">กดรับสิทธิ์โปรโมชั่น 1 แถม 1</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.png" alt="Good Day Coffee" class="footer-logo">
+                    <h3>Good Day Coffee</h3>
+                </div>
+                <p>เติมความสุขในทุกแก้ว สดชื่นทุกวัน กับกาแฟแท้หอมละมุนและเครื่องดื่มหลากหลายเมนูในราคาที่คุ้มค่า</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>เมนูลัด</h4>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#features">จุดเด่นของเรา</a></li>
+                    <li><a href="#menu">เมนูแนะนำ</a></li>
+                    <li><a href="#promotion">โปรโมชั่น</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>ติดต่อร้าน & เวลาทำการ</h4>
+                <p>เปิดบริการทุกวัน: 07:00 - 18:00 น.</p>
+                <p>โทรศัพท์: 089-123-4567</p>
+                <p>Line Official: @gooddaycoffee</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Good Day Coffee. สงวนลิขสิทธิ์.</p>
+        </div>
+    </footer>
+
+    <!-- Modal: แสดงโค้ดโปรโมชั่น -->
+    <div class="modal-backdrop" id="promo-modal">
+        <div class="modal-box">
+            <button class="modal-close" id="close-promo-modal">&times;</button>
+            <span class="promo-tag">ยินดีด้วย! คุณได้รับสิทธิ์</span>
+            <h3 class="modal-title">โปรโมชั่น ซื้อ 1 แถม 1</h3>
+            <p class="modal-desc">คัดลอกโค้ดด้านล่างเพื่อนำไปแสดงที่หน้าร้าน หรือใช้สั่งซื้อเครื่องดื่มได้ทันที</p>
+            <div class="coupon-box">
+                <span id="promo-code-text">GOODDAY1FREE1</span>
+                <button class="btn btn-primary btn-sm" id="copy-code-btn">คัดลอกโค้ด</button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback"></p>
+        </div>
+    </div>
+
+    <!-- Modal: ตะกร้าสินค้าจำลอง -->
+    <div class="modal-backdrop" id="cart-modal">
+        <div class="modal-box">
+            <button class="modal-close" id="close-cart-modal">&times;</button>
+            <h3 class="modal-title">รายการสั่งซื้อของคุณ</h3>
+            <div class="cart-items-list" id="cart-items-list">
+                <p class="empty-cart-msg">ยังไม่มีรายการสินค้าในตะกร้า</p>
+            </div>
+            <div class="cart-total-row">
+                <span>ยอดรวมทั้งหมด:</span>
+                <strong id="cart-total-price">0.-</strong>
+            </div>
+            <div class="cart-modal-actions">
+                <button class="btn btn-secondary" id="clear-cart-btn">ล้างตะกร้า</button>
+                <button class="btn btn-primary" id="checkout-btn">ยืนยันการสั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- เชื่อมต่อไฟล์ JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
